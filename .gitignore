@@ -1,0 +1,54 @@
+# ─── Node.js ──────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── Next.js ──────────────────────────────────────────────────────────────────
+frontend/.next/
+frontend/out/
+frontend/.vercel
+
+# ─── Backend uploads & audio (runtime generated) ──────────────────────────────
+backend/uploads/
+backend/public/audio/
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+*.egg
+
+# ─── Environment / Secrets ────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+
+# ─── VieNeu-TTS (external SDK — keep as submodule or exclude entirely) ─────────
+VieNeu-TTS/
+
+# ─── OS / Editor ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─── AI model caches ──────────────────────────────────────────────────────────
+*.gguf
+*.onnx
+*.bin
+__huggingface_cache__/
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+logs/
+*.log
